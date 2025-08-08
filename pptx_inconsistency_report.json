@@ -1,0 +1,146 @@
+{
+  "file": "NoogatAssignment.pptx",
+  "timestamp": "2025-08-08T04:47:09.699458+00:00",
+  "slides_parsed": 7,
+  "numeric_issues": [
+    {
+      "metric": "15 mins saved in lost productivity hours saved per slide cre",
+      "min": 2.0,
+      "max": 15.0,
+      "rel_diff": 6.49999999675,
+      "evidence": [
+        {
+          "slide": 0,
+          "line": "15 mins Saved in lost productivity hours Saved per slide created Case Study – Noogat helps consultants make decks 2x faster using AI Source:_______ Impact $2M Context Consultants often face challenges in creating decks efficiently due to repetitive tasks and manual data processing. This can lead to significant time wastage and decreased productivity. This enables consultants to focus on high-value tasks and deliver results faster. Our Approach Noogat's AI-powered solution streamlines the deck creation process by automating data analysis, content generation, and slide design.",
+          "value": 15.0
+        },
+        {
+          "slide": 0,
+          "line": "15 mins Saved in lost productivity hours Saved per slide created Case Study – Noogat helps consultants make decks 2x faster using AI Source:_______ Impact $2M Context Consultants often face challenges in creating decks efficiently due to repetitive tasks and manual data processing. This can lead to significant time wastage and decreased productivity. This enables consultants to focus on high-value tasks and deliver results faster. Our Approach Noogat's AI-powered solution streamlines the deck creation process by automating data analysis, content generation, and slide design.",
+          "value": 2.0
+        },
+        {
+          "slide": 0,
+          "line": "15 mins Saved in lost productivity hours Saved per slide created Case Study – Noogat helps consultants make decks 2x faster using AI Source:_______ Impact $2M Context Consultants often face challenges in creating decks efficiently due to repetitive tasks and manual data processing. This can lead to significant time wastage and decreased productivity. This enables consultants to focus on high-value tasks and deliver results faster. Our Approach Noogat's AI-powered solution streamlines the deck creation process by automating data analysis, content generation, and slide design.",
+          "value": 2.0
+        }
+      ]
+    },
+    {
+      "metric": "3x faster deck creation speed enhanced accuracy and consiste",
+      "min": 3.0,
+      "max": 20.0,
+      "rel_diff": 5.666666664777778,
+      "evidence": [
+        {
+          "slide": 1,
+          "line": "3x faster deck creation speed Enhanced accuracy and consistency in presentations High demand for fast and accurate deck creation. 20 mins saved per slide created Enabled focus on high-value tasks and faster delivery Manual data processing contributes to inefficiency. $3M saved in lost productivity hours annually Improved overall team efficiency & reduced manual effort This leads to significant time wastage & decreased productivity. Delivers results faster for clients. Enables consultants to focus on high-value tasks. Automates data analysis, content generation, and slide design.",
+          "value": 3.0
+        },
+        {
+          "slide": 1,
+          "line": "3x faster deck creation speed Enhanced accuracy and consistency in presentations High demand for fast and accurate deck creation. 20 mins saved per slide created Enabled focus on high-value tasks and faster delivery Manual data processing contributes to inefficiency. $3M saved in lost productivity hours annually Improved overall team efficiency & reduced manual effort This leads to significant time wastage & decreased productivity. Delivers results faster for clients. Enables consultants to focus on high-value tasks. Automates data analysis, content generation, and slide design.",
+          "value": 20.0
+        },
+        {
+          "slide": 1,
+          "line": "3x faster deck creation speed Enhanced accuracy and consistency in presentations High demand for fast and accurate deck creation. 20 mins saved per slide created Enabled focus on high-value tasks and faster delivery Manual data processing contributes to inefficiency. $3M saved in lost productivity hours annually Improved overall team efficiency & reduced manual effort This leads to significant time wastage & decreased productivity. Delivers results faster for clients. Enables consultants to focus on high-value tasks. Automates data analysis, content generation, and slide design.",
+          "value": 3.0
+        }
+      ]
+    },
+    {
+      "metric": "this saves an estimated 8 hours per consultant monthly. this",
+      "min": 4.0,
+      "max": 50.0,
+      "rel_diff": 11.499999997125,
+      "evidence": [
+        {
+          "slide": 2,
+          "line": "This saves an estimated 8 hours per consultant monthly. This saves an estimated 6 hours per consultant monthly. This saves an estimated 4 hours per consultant monthly. This saves an estimated 10 hours per consultant monthly. This saves an estimated 12 hours per consultant monthly. Key Time-Saving Areas in Slide Creation and Formatting Noogat: 50 Hours Saved Per Consultant Monthly Key Area Noogat automatically applies consistent formatting (e.g., fonts, colors, alignment) to slides, eliminating manual adjustments.",
+          "value": 8.0
+        },
+        {
+          "slide": 2,
+          "line": "This saves an estimated 8 hours per consultant monthly. This saves an estimated 6 hours per consultant monthly. This saves an estimated 4 hours per consultant monthly. This saves an estimated 10 hours per consultant monthly. This saves an estimated 12 hours per consultant monthly. Key Time-Saving Areas in Slide Creation and Formatting Noogat: 50 Hours Saved Per Consultant Monthly Key Area Noogat automatically applies consistent formatting (e.g., fonts, colors, alignment) to slides, eliminating manual adjustments.",
+          "value": 6.0
+        },
+        {
+          "slide": 2,
+          "line": "This saves an estimated 8 hours per consultant monthly. This saves an estimated 6 hours per consultant monthly. This saves an estimated 4 hours per consultant monthly. This saves an estimated 10 hours per consultant monthly. This saves an estimated 12 hours per consultant monthly. Key Time-Saving Areas in Slide Creation and Formatting Noogat: 50 Hours Saved Per Consultant Monthly Key Area Noogat automatically applies consistent formatting (e.g., fonts, colors, alignment) to slides, eliminating manual adjustments.",
+          "value": 4.0
+        },
+        {
+          "slide": 2,
+          "line": "This saves an estimated 8 hours per consultant monthly. This saves an estimated 6 hours per consultant monthly. This saves an estimated 4 hours per consultant monthly. This saves an estimated 10 hours per consultant monthly. This saves an estimated 12 hours per consultant monthly. Key Time-Saving Areas in Slide Creation and Formatting Noogat: 50 Hours Saved Per Consultant Monthly Key Area Noogat automatically applies consistent formatting (e.g., fonts, colors, alignment) to slides, eliminating manual adjustments.",
+          "value": 10.0
+        },
+        {
+          "slide": 2,
+          "line": "This saves an estimated 8 hours per consultant monthly. This saves an estimated 6 hours per consultant monthly. This saves an estimated 4 hours per consultant monthly. This saves an estimated 10 hours per consultant monthly. This saves an estimated 12 hours per consultant monthly. Key Time-Saving Areas in Slide Creation and Formatting Noogat: 50 Hours Saved Per Consultant Monthly Key Area Noogat automatically applies consistent formatting (e.g., fonts, colors, alignment) to slides, eliminating manual adjustments.",
+          "value": 12.0
+        },
+        {
+          "slide": 2,
+          "line": "This saves an estimated 8 hours per consultant monthly. This saves an estimated 6 hours per consultant monthly. This saves an estimated 4 hours per consultant monthly. This saves an estimated 10 hours per consultant monthly. This saves an estimated 12 hours per consultant monthly. Key Time-Saving Areas in Slide Creation and Formatting Noogat: 50 Hours Saved Per Consultant Monthly Key Area Noogat automatically applies consistent formatting (e.g., fonts, colors, alignment) to slides, eliminating manual adjustments.",
+          "value": 50.0
+        }
+      ]
+    },
+    {
+      "metric": "copilot offers moderate monthly time savings: 2 hours from b",
+      "min": 0.5,
+      "max": 12.0,
+      "rel_diff": 22.999999954,
+      "evidence": [
+        {
+          "slide": 3,
+          "line": "Copilot offers moderate monthly time savings: 2 hours from basic formatting, 3 hours from content generation, and 1 hour from limited chart/table support. Gamma provides minimal monthly time savings: 1 hour from basic formatting, 2 hours from content generation, and 0.5 hours from very basic chart/table creation. Noogat delivers significant monthly time savings: 10 hours from automated formatting, 12 hours from AI-powered content generation, and 8 hours from streamlined chart and table creation.",
+          "value": 2.0
+        },
+        {
+          "slide": 3,
+          "line": "Copilot offers moderate monthly time savings: 2 hours from basic formatting, 3 hours from content generation, and 1 hour from limited chart/table support. Gamma provides minimal monthly time savings: 1 hour from basic formatting, 2 hours from content generation, and 0.5 hours from very basic chart/table creation. Noogat delivers significant monthly time savings: 10 hours from automated formatting, 12 hours from AI-powered content generation, and 8 hours from streamlined chart and table creation.",
+          "value": 3.0
+        },
+        {
+          "slide": 3,
+          "line": "Copilot offers moderate monthly time savings: 2 hours from basic formatting, 3 hours from content generation, and 1 hour from limited chart/table support. Gamma provides minimal monthly time savings: 1 hour from basic formatting, 2 hours from content generation, and 0.5 hours from very basic chart/table creation. Noogat delivers significant monthly time savings: 10 hours from automated formatting, 12 hours from AI-powered content generation, and 8 hours from streamlined chart and table creation.",
+          "value": 1.0
+        },
+        {
+          "slide": 3,
+          "line": "Copilot offers moderate monthly time savings: 2 hours from basic formatting, 3 hours from content generation, and 1 hour from limited chart/table support. Gamma provides minimal monthly time savings: 1 hour from basic formatting, 2 hours from content generation, and 0.5 hours from very basic chart/table creation. Noogat delivers significant monthly time savings: 10 hours from automated formatting, 12 hours from AI-powered content generation, and 8 hours from streamlined chart and table creation.",
+          "value": 1.0
+        },
+        {
+          "slide": 3,
+          "line": "Copilot offers moderate monthly time savings: 2 hours from basic formatting, 3 hours from content generation, and 1 hour from limited chart/table support. Gamma provides minimal monthly time savings: 1 hour from basic formatting, 2 hours from content generation, and 0.5 hours from very basic chart/table creation. Noogat delivers significant monthly time savings: 10 hours from automated formatting, 12 hours from AI-powered content generation, and 8 hours from streamlined chart and table creation.",
+          "value": 2.0
+        },
+        {
+          "slide": 3,
+          "line": "Copilot offers moderate monthly time savings: 2 hours from basic formatting, 3 hours from content generation, and 1 hour from limited chart/table support. Gamma provides minimal monthly time savings: 1 hour from basic formatting, 2 hours from content generation, and 0.5 hours from very basic chart/table creation. Noogat delivers significant monthly time savings: 10 hours from automated formatting, 12 hours from AI-powered content generation, and 8 hours from streamlined chart and table creation.",
+          "value": 0.5
+        },
+        {
+          "slide": 3,
+          "line": "Copilot offers moderate monthly time savings: 2 hours from basic formatting, 3 hours from content generation, and 1 hour from limited chart/table support. Gamma provides minimal monthly time savings: 1 hour from basic formatting, 2 hours from content generation, and 0.5 hours from very basic chart/table creation. Noogat delivers significant monthly time savings: 10 hours from automated formatting, 12 hours from AI-powered content generation, and 8 hours from streamlined chart and table creation.",
+          "value": 10.0
+        },
+        {
+          "slide": 3,
+          "line": "Copilot offers moderate monthly time savings: 2 hours from basic formatting, 3 hours from content generation, and 1 hour from limited chart/table support. Gamma provides minimal monthly time savings: 1 hour from basic formatting, 2 hours from content generation, and 0.5 hours from very basic chart/table creation. Noogat delivers significant monthly time savings: 10 hours from automated formatting, 12 hours from AI-powered content generation, and 8 hours from streamlined chart and table creation.",
+          "value": 12.0
+        },
+        {
+          "slide": 3,
+          "line": "Copilot offers moderate monthly time savings: 2 hours from basic formatting, 3 hours from content generation, and 1 hour from limited chart/table support. Gamma provides minimal monthly time savings: 1 hour from basic formatting, 2 hours from content generation, and 0.5 hours from very basic chart/table creation. Noogat delivers significant monthly time savings: 10 hours from automated formatting, 12 hours from AI-powered content generation, and 8 hours from streamlined chart and table creation.",
+          "value": 8.0
+        }
+      ]
+    }
+  ],
+  "timeline_issues": [],
+  "textual_issues": []
+}
